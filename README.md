@@ -66,7 +66,7 @@ The probe uses the public Android Vulkan loader, not a mock. A CPU-written patte
 | Area | What is and is not established |
 |---|---|
 | Daily readiness | Experimental only. No production firmware, custom ROM, flashable ZIP or complete daily-driver certification. Network, telephony, camera, audio, GPS, battery and suspend behavior are not certified here. |
-| Stability | Short guarded boots and one final daily liveness observation >150 s with a live heartbeat. No long thermal soak or multi-hour stress guarantee. |
+| Stability | Guarded boots and one final daily run observed continuously by wall clock/heartbeat for at least 4 h 42 min (same boot confirmed by authenticated recovery; 285 battery samples, level 100%, 10.6 °C at last sample). No long thermal soak, heavy stress or multi-hour guarantee yet. |
 | GPU settings | Fixed experimental 390 MHz; higher DVFS states not validated. Kernel is lockdep-enabled and includes narrowly scoped compatibility workarounds for the older DDK. |
 | Vulkan | Hardware transfer/readback and capability enumeration pass; no Vulkan game, swapchain, DEQP or sustained Vulkan render claim. |
 | VNC | ~55 fps with a loopback client; full viewer handshake/encoding/remote input not accepted here. |

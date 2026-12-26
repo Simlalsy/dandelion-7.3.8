@@ -175,7 +175,7 @@ T203_SKIP_NO_CLIENT=1
 
 **Not established:**
 
-- long-duration stability, thermal throttling behavior, repeated cold-boot stress, battery/charger behavior or camera/audio/GPS readiness;
+- long-duration stability, thermal throttling behavior, repeated cold-boot stress, battery/charger behavior or camera/audio/GPS readiness. A follow-up observation on 2026-12-26 kept the accepted daily configuration alive in one boot for at least 4 h 42 min; see the [handoff ledger](handoff-and-remediation.md) for that baseline and its limits;
 - Vulkan games, DEQP, swapchain presentation, heavy shader workloads or stable 60 fps under Vulkan rendering;
 - 60 fps in every app/game or throughout the whole boot. Idle windows naturally produce no new frames;
 - stable 60 fps with a real remote VNC viewer attached; the full-copy path measured ~55 fps with a loopback client;
