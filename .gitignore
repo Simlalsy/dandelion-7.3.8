@@ -1,0 +1,17 @@
+# Local rejects for generated or sensitive artifacts
+out/
+*.img
+*.gz
+*.bin
+*.dtb
+*.o
+*.ko
+*.so
+*.fw
+*.log
+vmlinux
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
