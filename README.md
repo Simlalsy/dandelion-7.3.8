@@ -16,7 +16,7 @@ This repository contains **only the Linux 7.3.8 milestone and its authored sourc
 |:---:|---|
 | <img src="docs/assets/t203/framebuffer-app-drawer.png" width="280" alt="Final Redroid Launcher app drawer read back from /dev/fb0, rendered by the vendor PowerVR stack"> | **Launcher app drawer read from `/dev/fb0` during the final vendor-GPU run.** This is a framebuffer capture, not a camera photograph. The physical-display path sustained approximately **59–60 fps** in the scoped scroll workload with no VNC client attached. |
 
-[English](#english) · [简体中文](#中文) · [Full technical report](docs/powervr-gles-vulkan-milestone.md) · [Curated sources and patches](tools/t203-powervr/README.md) · [Contributing notes](#contributing-and-safety)
+[English](#english) · [简体中文](#中文) · [Full technical report](docs/powervr-gles-vulkan-milestone.md) · [Handoff and remediation ledger](docs/handoff-and-remediation.md) · [Curated sources and patches](tools/t203-powervr/README.md) · [Contributing notes](#contributing-and-safety)
 
 ## English
 
@@ -87,6 +87,7 @@ Read the [full technical report](docs/powervr-gles-vulkan-milestone.md) for exac
 | Path | Contents |
 |---|---|
 | [docs/powervr-gles-vulkan-milestone.md](docs/powervr-gles-vulkan-milestone.md) | Technical report: hardware results, fps table, Vulkan probe details, final settings, limits and rollback. |
+| [docs/handoff-and-remediation.md](docs/handoff-and-remediation.md) | Living handoff ledger: extended-run baseline, all known deficiencies with severity/acceptance criteria, repair order and status. |
 | [tools/t203-powervr/](tools/t203-powervr/README.md) | Authored display shim C source, benchmark helper, GED interposer, Vulkan hardware-copy probe and five version-specific patch/helper scripts. |
 | [docs/assets/t203/](docs/assets/t203/SHA256SUMS) | Live fb0 capture used as public display evidence and its SHA-256. |
 
@@ -126,4 +127,4 @@ Redmi 9A（`dandelion`、MediaTek MT6762G/MT6765 系列平台、PowerVR GE8320�
 
 **未验证范围：** 长时间热稳定/反复冷启动耐久、真实远程 VNC 查看器完整画面及输入、Vulkan 游戏/swapchain/DEQP、所有场景恒定 60fps，以及网络、相机、音频、GPS、续航、生产安全性等完整日常系统认证。当前是实验性 bring-up，不是量产固件、可刷 ROM 或完整定制系统。
 
-**公开内容：** 仅作者编写的显示 shim 源码、基准助手、GED 兼容层、Vulkan 探针、版本相关的内核/模块补丁脚本、脱敏技术报告和一张 89,997 字节的 `/dev/fb0` 读回 PNG。**不发布**原厂固件、闭源 GPU `.so`、boot/rootfs 镜像、修改后的二进制模块、原始设备日志、序列号、串口、引导 nonce 或凭据。详见[完整技术报告](docs/powervr-gles-vulkan-milestone.md)与[源码/补丁说明](tools/t203-powervr/README.md)。
+**公开内容：** 仅作者编写的显示 shim 源码、基准助手、GED 兼容层、Vulkan 探针、版本相关的内核/模块补丁脚本、脱敏技术报告和一张 89,997 字节的 `/dev/fb0` 读回 PNG。**不发布**原厂固件、闭源 GPU `.so`、boot/rootfs 镜像、修改后的二进制模块、原始设备日志、序列号、串口、引导 nonce 或凭据。详见[完整技术报告](docs/powervr-gles-vulkan-milestone.md)、[交接与逐项修复台账](docs/handoff-and-remediation.md)与[源码/补丁说明](tools/t203-powervr/README.md)。
